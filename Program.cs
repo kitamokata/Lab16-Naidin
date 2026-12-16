@@ -132,3 +132,39 @@
 // {
 //     Console.WriteLine(num);
 // }
+
+// Вариант 1
+
+// using System.Runtime.Serialization.Formatters;
+
+// Console.Write("Сколько чисел? ");
+// int count = int.Parse(Console.ReadLine());
+// int[] numbers = new int[count];
+// int sum = 0;
+
+// for (int i = 0; i < numbers.Length; i++)
+// {
+//     Console.Write($"Число {i + 1}: ");
+//     numbers[i] = int.Parse(Console.ReadLine());
+//     sum += numbers[i];
+// }
+
+// Console.WriteLine($"Сумма чисел: {sum}");
+// Console.WriteLine();
+
+// Вариант 8
+
+double[] temp = { 22.1, -19, 18.5, -1, 0, 30.4 };
+
+for (int i = 0; i < temp.Length; i++)
+{
+    if (temp[i] < 0)
+    {
+        temp[i] = 0;
+    }
+}
+
+foreach (double temps in temp)
+{
+    Console.WriteLine(temps);
+}
