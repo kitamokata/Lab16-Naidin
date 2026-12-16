@@ -19,20 +19,20 @@
 
 
 
-int[] points = { 4, 7, 2, 11, 5 };
+// int[] points = { 4, 7, 2, 11, 5 };
 
-for (int i = 0; i < points.Length; i++)
-{
-    if (points[i] < 10)
-    {
-        points[i] = points[i] + 1;
-    }
-}
+// for (int i = 0; i < points.Length; i++)
+// {
+//     if (points[i] < 10)
+//     {
+//         points[i] = points[i] + 1;
+//     }
+// }
 
-foreach (int point in points)
-{
-    Console.WriteLine(point);
-}
+// foreach (int point in points)
+// {
+//     Console.WriteLine(point);
+// }
 
 
 // int[] grades = { 4, 5, 3, 5, 4, 2 };
